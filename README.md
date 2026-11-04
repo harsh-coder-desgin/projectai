@@ -2,7 +2,7 @@
 An AI-powered web application that generates project ideas based on the user's selected technologies and skills.
 
 ## Description
-An AI-powered project idea generator for web developers. Users select their frontend, backend, database, and other skills, then chat with AI to get project ideas based on their selected technologies. The AI provides practical project concepts, features, descriptions, and recommended technology stacks to help developers build projects that match their skills.
+An AI-powered project idea generator for a web developers. Users select their frontend, backend, database, and other skills, then chat with AI to get project ideas based on their selected technologies. The AI provides practical project concepts, features, descriptions, and recommended technology stacks to help developers build projects that match their skills.
 
 ## 🛠️ Tech Stack
 
