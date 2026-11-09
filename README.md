@@ -45,6 +45,8 @@ Project Idea Ai/
 │       ├── db/
 │       ├── middleware/
 │       ├── models/
+│       ├── routes/
+│       ├── utils/
 │       └── ...
 ├── frontend/
 │   └── src/
@@ -52,7 +54,8 @@ Project Idea Ai/
 │       ├── Components/
 │       ├── Context/
 │       ├── hooks/
-│       ├── layout/
+│       ├── pages/
+│       ├── styles/
 │       └── ...
 ├── README.md
 ```
