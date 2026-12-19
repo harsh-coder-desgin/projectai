@@ -3,7 +3,7 @@ import { ApiResponse } from "../utils/ApiResponse.js"
 import { ApiError } from "../utils/ApiError.js"
 import UserData from "../models/UserData.model.js"
 import { System_prompt_AI_check } from "../utils/System prompt.js"
-import AItool from "./Aitool.js"
+import AItool from "../aitool/Aitool.js"
 
 const ai = new GoogleGenAI({
     apiKey: process.env.Gemini_API,
